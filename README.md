@@ -60,3 +60,14 @@ Available upon request.
 
 
 Thanks for stopping by! 😊
+
+
+More about RomerolWeb:
+As a cv advisor from the /small-business:hiring-screener perspective:
+
+### Featured LinkedIn Posts
+
+* 🎥 **[Marketing vs. Developers (Office Humour)](https://linkedin.com)** — When marketing needs to reply to software developers commenting on a viral video.
+* 🚀 **[Improving the PRX Vault Search Experience](https://linkedin.com)** — Behind the scenes on engineering a faster, more intuitive search function.
+* 🔒 **[Behind the Scenes of Data Security at PRX Vault](https://www.linkedin.com/posts/prx-vault_prxvault-datasecurity-softwareengineering-activity-7502500909768368128-R3yM)** — How we handle customer data responsibly and keep sensitive information protected.
+
