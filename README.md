@@ -62,12 +62,9 @@ Available upon request.
 Thanks for stopping by! 😊
 
 
-More about RomerolWeb:
-As a cv advisor from the /small-business:hiring-screener perspective:
-
 ### Featured LinkedIn Posts
 
-* 🎥 **[Marketing vs. Developers (Office Humour)](https://linkedin.com)** — When marketing needs to reply to software developers commenting on a viral video.
-* 🚀 **[Improving the PRX Vault Search Experience](https://linkedin.com)** — Behind the scenes on engineering a faster, more intuitive search function.
-* 🔒 **[Behind the Scenes of Data Security at PRX Vault](https://www.linkedin.com/posts/prx-vault_prxvault-datasecurity-softwareengineering-activity-7502500909768368128-R3yM)** — How we handle customer data responsibly and keep sensitive information protected.
-
+* 🔒 **[Behind the Scenes of Data Security at PRX Vault](https://www.linkedin.com/posts/prx-vault_prxvault-datasecurity-softwareengineering-activity-7502500909768368128-R3yM)** — I explain how we keep customer data protected (1 minute video).
+* 🚀 **[A Faster Search for PRX Vault Members](https://www.linkedin.com/posts/prx-vault_prxvault-startuplife-teamprx-activity-7505377592657678337-4_px)** — The team gets together to see the new search I built in action.
+* 🎥 **[Marketing vs. Developers (Office Humour)](https://www.linkedin.com/posts/prx-vault_prxvault-marketingvsdevelopers-officehumour-activity-7523142040935837696-8JZi)** — PRX Vault's marketing team replies to the developers who commented on the search video.
+* 😄 **[Can It Be Done by Friday? (Office Humour)](https://www.linkedin.com/posts/prx-vault_startuplife-officehumour-workplacehumour-activity-7520593910813904896-5hJi)** — Office humour from the PRX Vault team.
